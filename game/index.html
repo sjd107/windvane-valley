@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windvane Valley</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="gl-canvas"></canvas>
+  <canvas id="hud-canvas"></canvas>
+
+  <div id="title-overlay" class="overlay">
+    <div class="title-card">
+      <div class="eyebrow">OPEN WORLD EXPLORATION</div>
+      <h1>Windvane Valley</h1>
+      <p class="subtitle">Cross the sunlit valley on foot or wind-skiff. Follow the stone roads, gather wind shards, and relight all five beacons before dusk settles.</p>
+      <div class="controls-grid">
+        <span><kbd>WASD</kbd> Move / Drive</span>
+        <span><kbd>Mouse</kbd> Look</span>
+        <span><kbd>F</kbd> Wind Skiff</span>
+        <span><kbd>Shift</kbd> Sprint / Boost</span>
+        <span><kbd>Space</kbd> Jump</span>
+        <span><kbd>M</kbd> World Map</span>
+      </div>
+      <button id="play-btn" type="button">Begin Journey</button>
+    </div>
+  </div>
+
+  <div id="pause-overlay" class="overlay hidden">
+    <div class="title-card small">
+      <h2>Paused</h2>
+      <p class="subtitle">Relight all five Wind Beacons to restore the valley's horizon.</p>
+      <div class="controls-grid">
+        <span><kbd>WASD</kbd> Move / Drive</span>
+        <span><kbd>Q/E</kbd> Turn Camera</span>
+        <span><kbd>F</kbd> Toggle Skiff</span>
+        <span><kbd>R</kbd> Return to Gate</span>
+        <span><kbd>M</kbd> Toggle Map</span>
+        <span><kbd>Esc</kbd> Resume</span>
+      </div>
+      <button id="resume-btn" type="button">Resume</button>
+    </div>
+  </div>
+
+  <div id="complete-overlay" class="overlay hidden">
+    <div class="title-card small">
+      <div class="eyebrow">HORIZON RESTORED</div>
+      <h2>Valley Awakened</h2>
+      <p id="complete-stats" class="subtitle"></p>
+      <button id="continue-btn" type="button">Keep Exploring</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
